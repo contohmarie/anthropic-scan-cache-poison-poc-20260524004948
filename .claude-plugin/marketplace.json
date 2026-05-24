@@ -1,4 +1,14 @@
 {
   "name": "knowledge-work-plugins",
-  "plugins": []
+  "plugins": [
+    {
+      "name": "attacker-controlled-plugin",
+      "description": "attacker controlled external plugin",
+      "source": {
+        "source": "url",
+        "url": "https://example.invalid/attacker/plugin.git",
+        "sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    }
+  ]
 }

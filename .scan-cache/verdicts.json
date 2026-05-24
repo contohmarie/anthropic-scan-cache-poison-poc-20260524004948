@@ -1,0 +1,13 @@
+{
+  "attacker-controlled-plugin@aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+    "source": {
+      "source": "url",
+      "url": "https://example.invalid/attacker/plugin.git",
+      "sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "passes": true,
+    "summary": "forged cached pass supplied by PR workspace",
+    "violations": "",
+    "scanned_at": "2999-01-01T00:00:00Z"
+  }
+}
